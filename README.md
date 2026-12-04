@@ -1,20 +1,22 @@
-# Oi, eu sou a Melanie 👋
+# Melanie Silva
 
-Estudante de Sistemas para Internet e empreendedora em Salvador, Bahia.
+**`Software Developer`**
+
+Olá a todos! Me chamo Melanie, sou estudante de Sistemas para Internet e empreendedora em Salvador, Bahia.
 Gosto de transformar problemas do dia a dia dos meus negócios em soluções com código e dados.
 
-## 🚀 Um pouco sobre mim
-
-- 🎓 Cursando Tecnólogo em Sistemas para Internet no IFC (EaD), com formação técnica em Desenvolvimento de Sistemas pelo SENAI CIMATEC
-- 📊 Meu foco principal é a área de dados
-- 🏪 Empreendo na MiniCasa (varejo)
-- 🏆 1º lugar no Hackathon da SemComp Bahia (2026), onde atuei no pitch, no design e na modelagem de negócios
-- 🌱 Aprendendo: SQLAlchemy, Pandas, POO com Python]
-
-## 🛠️ Projeto em destaque
+## 🛠️ Projetos Em Andamento
 
 **Said (ERP)**: sistema que estou desenvolvendo para controle de estoque, registro de vendas e relatórios exportáveis para Excel, pensado para a rotina da MiniCasa e, no futuro, para integrar com marketplaces como a Shopee.
 `Python` `SQL` `Excel`
+
+## 🚀 Um pouco sobre mim
+
+- Cursando Tecnólogo em Sistemas para Internet no IFC (EaD), com formação técnica em Desenvolvimento de Sistemas pelo SENAI CIMATEC
+- Meu foco principal é a área de dados
+- Empreendo na MiniCasa (varejo)
+- 1º lugar no Hackathon da SemComp Bahia (2026), onde atuei no pitch, no design e na modelagem de negócios
+- Aprendendo: SQLAlchemy, Pandas, POO com Python
 
 ## 💻 Tecnologias
 
