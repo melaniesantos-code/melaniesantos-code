@@ -31,7 +31,3 @@ Gosto de transformar problemas do dia a dia dos meus negócios em soluções com
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/melanie-silva-a842bb21a/)
 - ✉️ melaniesantos967@gmail.com
-
-## 📈 GitHub stats (opcional)
-
-![Stats](https://github-readme-stats.vercel.app/api?username=melaniesantos-code&show_icons=true&theme=default)
